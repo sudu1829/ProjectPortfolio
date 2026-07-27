@@ -536,8 +536,8 @@ function Experience() {
 const PROJECTS = [
   {
     title: "Service Hub Application",
-    description: "A full-stack service booking platform built with Java, React.js, MySQL, HTML and CSS.",
-    tech: ["Java", "React", "MySQL", "HTML", "CSS"],
+    description: "A full-stack service booking platform built with Python, React.js, MySQL, HTML and CSS.",
+    tech: ["Python", "React", "MySQL", "HTML", "CSS"],
     features: ["User Login", "Registration", "Home Dashboard", "Book Services", "Feedback Module", "Responsive UI", "Manual Testing"],
     github: "https://github.com/sudu1829/ServiceHub-",
     image: projectImg,
